@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Jane Developer - Get in touch for web development projects, consulting, and collaborations." />
+    <meta name="keywords" content="contact, web developer, consultation, hire, projects" />
+    <meta name="author" content="Jane Developer" />
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact - Jane Developer" />
+    <meta property="og:description" content="Get in touch with Jane Developer for your next web project." />
+    <meta property="og:type" content="website" />
+    
+    <title>Contact - Jane Developer | Accessible Web Developer</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="site-grid">
+      <header class="site-header" role="banner">
+        <div class="logo">
+          <a href="index.html">Jane Developer</a>
+        </div>
+        
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+        
+        <button 
+          id="theme-toggle" 
+          class="theme-toggle" 
+          aria-pressed="false" 
+          aria-label="Toggle dark mode"
+          type="button">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </header>
+
+      <main class="content" id="main-content" role="main">
+        <section class="contact-page" aria-labelledby="page-title">
+          <h1 id="page-title">Get in Touch</h1>
+          <p class="intro-text">Have a project in mind or want to discuss web development and accessibility? I'd love to hear from you! Send me a message and I'll respond within 2-3 business days.</p>
+
+          <div class="contact-container">
+            <!-- Contact Form -->
+            <section class="contact-form-section" aria-labelledby="form-heading">
+              <h2 id="form-heading">Send Me a Message</h2>
+              
+              <form 
+                method="POST"
+                action="#"
+                class="contact-form"
+                id="contact-form"
+                aria-labelledby="form-heading"
+                aria-describedby="form-description"
+                novalidate
+              >
+                <p id="form-description" class="form-description">
+                  All fields marked with <span aria-label="required">*</span> are required. We respect your privacy and will never share your information.
+                </p>
+
+                <!-- Name Field -->
+                <div class="form-group">
+                  <label for="form-name">
+                    Full Name
+                    <span class="required" aria-label="required">*</span>
+                  </label>
+                  <input 
+                    type="text"
+                    id="form-name"
+                    name="name"
+                    required
+                    aria-required="true"
+                    placeholder="Jane Smith"
+                    pattern="[A-Za-z\s]+"
+                    aria-describedby="name-help"
+                  />
+                  <span id="name-help" class="form-help">Please enter your full name</span>
+                  <span id="name-error" class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+
+                <!-- Email Field -->
+                <div class="form-group">
+                  <label for="form-email">
+                    Email Address
+                    <span class="required" aria-label="required">*</span>
+                  </label>
+                  <input 
+                    type="email"
+                    id="form-email"
+                    name="email"
+                    required
+                    aria-required="true"
+                    placeholder="jane@example.com"
+                    aria-describedby="email-help"
+                  />
+                  <span id="email-help" class="form-help">We'll use this to contact you back</span>
+                  <span id="email-error" class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+
+                <!-- Phone Field (Optional) -->
+                <div class="form-group">
+                  <label for="form-phone">
+                    Phone Number (Optional)
+                  </label>
+                  <input 
+                    type="tel"
+                    id="form-phone"
+                    name="phone"
+                    placeholder="+1 (555) 123-4567"
+                    aria-describedby="phone-help"
+                  />
+                  <span id="phone-help" class="form-help">Include country code if outside the US</span>
+                </div>
+
+                <!-- Project Type -->
+                <div class="form-group">
+                  <label for="form-type">
+                    Type of Project
+                    <span class="required" aria-label="required">*</span>
+                  </label>
+                  <select 
+                    id="form-type"
+                    name="type"
+                    required
+                    aria-required="true"
+                    aria-describedby="type-help"
+                  >
+                    <option value="">Select a project type...</option>
+                    <option value="website">New Website</option>
+                    <option value="redesign">Website Redesign</option>
+                    <option value="consulting">Accessibility Consulting</option>
+                    <option value="audit">Audit & Optimization</option>
+                    <option value="training">Training & Mentoring</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <span id="type-help" class="form-help">This helps me understand your needs</span>
+                  <span id="type-error" class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+
+                <!-- Budget Range -->
+                <div class="form-group">
+                  <fieldset>
+                    <legend>Estimated Budget (Optional)</legend>
+                    <div class="radio-group" role="group" aria-labelledby="budget-legend">
+                      <div class="radio-item">
+                        <input 
+                          type="radio"
+                          id="budget-small"
+                          name="budget"
+                          value="under-5k"
+                        />
+                        <label for="budget-small">Under $5,000</label>
+                      </div>
+                      <div class="radio-item">
+                        <input 
+                          type="radio"
+                          id="budget-medium"
+                          name="budget"
+                          value="5k-15k"
+                        />
+                        <label for="budget-medium">$5,000 - $15,000</label>
+                      </div>
+                      <div class="radio-item">
+                        <input 
+                          type="radio"
+                          id="budget-large"
+                          name="budget"
+                          value="15k-plus"
+                        />
+                        <label for="budget-large">$15,000+</label>
+                      </div>
+                      <div class="radio-item">
+                        <input 
+                          type="radio"
+                          id="budget-undecided"
+                          name="budget"
+                          value="undecided"
+                        />
+                        <label for="budget-undecided">Still figuring it out</label>
+                      </div>
+                    </div>
+                  </fieldset>
+                </div>
+
+                <!-- Message Field -->
+                <div class="form-group">
+                  <label for="form-message">
+                    Tell Me About Your Project
+                    <span class="required" aria-label="required">*</span>
+                  </label>
+                  <textarea 
+                    id="form-message"
+                    name="message"
+                    required
+                    aria-required="true"
+                    rows="8"
+                    placeholder="Describe your project goals, timeline, and any specific requirements..."
+                    aria-describedby="message-help message-count"
+                    maxlength="2000"
+                  ></textarea>
+                  <span id="message-help" class="form-help">Minimum 20 characters, maximum 2000 characters</span>
+                  <span id="message-count" class="character-count" role="status" aria-live="polite">
+                    <span id="char-current">0</span> / 2000 characters
+                  </span>
+                  <span id="message-error" class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+
+                <!-- Privacy Checkbox -->
+                <div class="form-group checkbox-group">
+                  <input 
+                    type="checkbox"
+                    id="form-privacy"
+                    name="privacy"
+                    required
+                    aria-required="true"
+                    aria-describedby="privacy-text"
+                  />
+                  <label for="form-privacy" id="privacy-text">
+                    I agree to the privacy policy and understand my information will be used only to respond to this inquiry
+                    <span class="required" aria-label="required">*</span>
+                  </label>
+                  <span id="privacy-error" class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+
+                <!-- Form submission status -->
+                <div id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true"></div>
+
+                <!-- Submit Button -->
+                <div class="form-actions">
+                  <button 
+                    type="submit"
+                    class="cta"
+                    aria-busy="false"
+                  >
+                    Send Message
+                  </button>
+                  <button 
+                    type="reset"
+                    class="btn-secondary"
+                  >
+                    Clear Form
+                  </button>
+                </div>
+
+              </form>
+            </section>
+
+            <!-- Alternative Contact Methods -->
+            <aside class="contact-info" aria-labelledby="contact-info-heading">
+              <h2 id="contact-info-heading">Other Ways to Reach Me</h2>
+              
+              <div class="contact-method">
+                <h3>Email</h3>
+                <p>
+                  <a href="mailto:hello@example.com">hello@example.com</a>
+                </p>
+                <p class="text-small">I typically respond within 24-48 hours</p>
+              </div>
+
+              <div class="contact-method">
+                <h3>Social Media</h3>
+                <ul class="social-links">
+                  <li>
+                    <a href="https://linkedin.com" aria-label="Connect with me on LinkedIn">LinkedIn</a>
+                  </li>
+                  <li>
+                    <a href="https://github.com" aria-label="Check out my code on GitHub">GitHub</a>
+                  </li>
+                  <li>
+                    <a href="https://twitter.com" aria-label="Follow me on Twitter">Twitter</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="contact-method">
+                <h3>Availability</h3>
+                <p>Currently available for new projects and consulting work. I typically respond to inquiries within 2-3 business days.</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+          <p>&copy; <span id="year">2024</span> Jane Developer. All rights reserved.</p>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <p>Built with semantic HTML5, accessible CSS, and progressive enhancement principles.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      
+      // Theme toggle
+      const themeToggle = document.getElementById('theme-toggle');
+      const htmlElement = document.documentElement;
+      
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      if (savedTheme === 'dark') {
+        htmlElement.setAttribute('data-theme', 'dark');
+        themeToggle.setAttribute('aria-pressed', 'true');
+      }
+      
+      themeToggle.addEventListener('click', () => {
+        const currentTheme = htmlElement.getAttribute('data-theme') || 'light';
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        htmlElement.setAttribute('data-theme', newTheme);
+        themeToggle.setAttribute('aria-pressed', newTheme === 'dark');
+        localStorage.setItem('theme', newTheme);
+      });
+
+      // Form validation and submission
+      const form = document.getElementById('contact-form');
+      const messageField = document.getElementById('form-message');
+      const charCount = document.getElementById('char-current');
+
+      // Character counter
+      messageField.addEventListener('input', () => {
+        charCount.textContent = messageField.value.length;
+      });
+
+      // Form submission handler
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const statusDiv = document.getElementById('form-status');
+        
+        // Validate form
+        if (!form.checkValidity()) {
+          statusDiv.textContent = 'Please fill in all required fields.';
+          statusDiv.classList.add('error');
+          return;
+        }
+
+        // Show loading state
+        submitBtn.setAttribute('aria-busy', 'true');
+        submitBtn.disabled = true;
+        statusDiv.textContent = 'Sending your message...';
+        statusDiv.classList.remove('error', 'success');
+
+        try {
+          // Simulate form submission (replace with actual endpoint)
+          await new Promise(resolve => setTimeout(resolve, 1500));
+          
+          statusDiv.textContent = 'Thank you for your message! I\'ll get back to you soon.';
+          statusDiv.classList.add('success');
+          form.reset();
+          charCount.textContent = '0';
+        } catch (error) {
+          statusDiv.textContent = 'There was an error sending your message. Please try again or email directly.';
+          statusDiv.classList.add('error');
+        } finally {
+          submitBtn.setAttribute('aria-busy', 'false');
+          submitBtn.disabled = false;
+        }
+      });
+
+      // Custom validation messages
+      form.querySelectorAll('input[required], textarea[required]').forEach(field => {
+        field.addEventListener('invalid', (e) => {
+          e.preventDefault();
+          const errorEl = document.getElementById(field.id + '-error');
+          
+          if (field.type === 'email' && field.validity.typeMismatch) {
+            errorEl.textContent = 'Please enter a valid email address.';
+          } else if (field.validity.valueMissing) {
+            errorEl.textContent = 'This field is required.';
+          } else if (field.validity.tooShort) {
+            errorEl.textContent = `Please enter at least ${field.minLength} characters.`;
+          }
+        });
+
+        field.addEventListener('input', () => {
+          const errorEl = document.getElementById(field.id + '-error');
+          errorEl.textContent = '';
+        });
+      });
+    </script>
+  </body>
+</html>
+        </section>
+      </main>
+
+      <footer class="site-footer" role="contentinfo">
+        <p>&copy; <span id="year"></span> Jane Developer — <a href="index.html">Home</a></p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

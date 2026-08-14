@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Responsive, accessible portfolio showcasing web development projects, skills, and experience. Built with modern HTML5 and CSS." />
+    <meta name="keywords" content="web developer, portfolio, projects, frontend, accessibility" />
+    <meta name="author" content="Jane Developer" />
+    <meta name="theme-color" content="#0ea5e9" />
+    
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <meta property="og:title" content="Jane Developer - Web Developer Portfolio" />
+    <meta property="og:description" content="Accessible, responsive portfolio showcasing web development projects and skills." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com" />
+    
+    <title>Jane Developer - Accessible Web Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' fill='%230ea5e9'>J</text></svg>" />
+  </head>
+  <body>
+    <!-- Skip to main content link for keyboard navigation -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="site-grid">
+      <!-- Header: Site branding and navigation -->
+      <header class="site-header" role="banner">
+        <div class="logo">
+          <a href="index.html" aria-current="page">Jane Developer</a>
+        </div>
+        
+        <!-- Main navigation with ARIA labels -->
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html#about" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        
+        <!-- Theme toggle button with ARIA labels -->
+        <button 
+          id="theme-toggle" 
+          class="theme-toggle" 
+          aria-pressed="false" 
+          aria-label="Toggle dark mode"
+          type="button">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero" id="home" aria-labelledby="hero-heading">
+        <div class="hero-inner">
+          <h1 id="hero-heading">Designing Delightful, Accessible Experiences</h1>
+          <p class="lede">I build responsive, semantic web interfaces using modern HTML5, CSS, and JavaScript with a focus on accessibility and performance.</p>
+          <a class="cta" href="projects.html">View My Work</a>
+        </div>
+      </section>
+
+      <!-- Main Content Area -->
+      <main class="content" id="main-content" role="main">
+        
+        <!-- About Section -->
+        <section id="about" class="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">About</h2>
+          <p>I'm a front-end developer specializing in creating accessible, performant, and beautifully designed web interfaces. I combine semantic HTML5, modern CSS, and JavaScript best practices to deliver exceptional user experiences.</p>
+          <p>With a passion for accessibility standards and performance optimization, I ensure every project is usable by everyone, regardless of their abilities or technology.</p>
+          <a href="about.html" class="read-more">Read full biography →</a>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Core Skills</h2>
+          <ul class="skills-list">
+            <li><strong>HTML5</strong> - Semantic markup and accessibility</li>
+            <li><strong>CSS3</strong> - Responsive design and animations</li>
+            <li><strong>JavaScript</strong> - Interactive enhancements</li>
+            <li><strong>WCAG 2.1</strong> - Accessibility compliance</li>
+            <li><strong>Performance</strong> - Optimization and metrics</li>
+            <li><strong>SEO</strong> - Search engine optimization</li>
+          </ul>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="projects" aria-labelledby="projects-heading">
+          <h2 id="projects-heading">Featured Projects</h2>
+          <p>A selection of recent projects showcasing semantic HTML, accessibility, and responsive design:</p>
+          
+          <div class="projects-grid">
+            <article class="project-card" aria-labelledby="project-1-title">
+              <div class="project-image-wrapper">
+                <img 
+                  src="https://via.placeholder.com/800x450?text=Project+Alpha" 
+                  alt="Screenshot of Project Alpha - accessible dashboard with semantic HTML structure"
+                  loading="lazy"
+                  width="800"
+                  height="450"
+                />
+              </div>
+              <div class="card-body">
+                <h3 id="project-1-title">Project Alpha</h3>
+                <p>Responsive dashboard using CSS Grid and semantic HTML. Fully accessible with ARIA labels and keyboard navigation.</p>
+                <div class="card-actions">
+                  <a href="#" aria-label="View live demo of Project Alpha">Live Demo</a>
+                  <a href="#" aria-label="View source code for Project Alpha">Source Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" aria-labelledby="project-2-title">
+              <div class="project-image-wrapper">
+                <img 
+                  src="https://via.placeholder.com/800x450?text=Project+Beta" 
+                  alt="Screenshot of Project Beta - component library with dark mode support"
+                  loading="lazy"
+                  width="800"
+                  height="450"
+                />
+              </div>
+              <div class="card-body">
+                <h3 id="project-2-title">Project Beta</h3>
+                <p>Design system with accessible components and theme support. Implements best practices for form controls and interactive elements.</p>
+                <div class="card-actions">
+                  <a href="#" aria-label="View live demo of Project Beta">Live Demo</a>
+                  <a href="#" aria-label="View source code for Project Beta">Source Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" aria-labelledby="project-3-title">
+              <div class="project-image-wrapper">
+                <img 
+                  src="https://via.placeholder.com/800x450?text=Project+Gamma" 
+                  alt="Screenshot of Project Gamma - interactive data visualizations with accessible patterns"
+                  loading="lazy"
+                  width="800"
+                  height="450"
+                />
+              </div>
+              <div class="card-body">
+                <h3 id="project-3-title">Project Gamma</h3>
+                <p>Interactive data visualizations with accessible SVG patterns, keyboard controls, and screen reader support.</p>
+                <div class="card-actions">
+                  <a href="#" aria-label="View live demo of Project Gamma">Live Demo</a>
+                  <a href="#" aria-label="View source code for Project Gamma">Source Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p style="text-align: center; margin-top: 2rem;">
+            <a href="projects.html" class="cta">View All Projects</a>
+          </p>
+        </section>
+
+      </main>
+
+      <!-- Footer: Site information -->
+      <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+          <p>&copy; <span id="year">2024</span> Jane Developer. All rights reserved.</p>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <p>Built with semantic HTML5, accessible CSS, and progressive enhancement principles.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // Set current year in footer
+      document.getElementById('year').textContent = new Date().getFullYear();
+      
+      // Theme toggle functionality
+      const themeToggle = document.getElementById('theme-toggle');
+      const htmlElement = document.documentElement;
+      
+      // Check for saved theme preference
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      if (savedTheme === 'dark') {
+        htmlElement.setAttribute('data-theme', 'dark');
+        themeToggle.setAttribute('aria-pressed', 'true');
+      }
+      
+      // Toggle theme on button click
+      themeToggle.addEventListener('click', () => {
+        const currentTheme = htmlElement.getAttribute('data-theme') || 'light';
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        htmlElement.setAttribute('data-theme', newTheme);
+        themeToggle.setAttribute('aria-pressed', newTheme === 'dark');
+        localStorage.setItem('theme', newTheme);
+      });
+    </script>
+  </body>
+</html>

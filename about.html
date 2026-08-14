@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="About Jane Developer - Frontend developer specializing in accessible, responsive web design and performance optimization." />
+    <meta name="keywords" content="web developer, experience, skills, about, frontend" />
+    <meta name="author" content="Jane Developer" />
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="About Jane Developer" />
+    <meta property="og:description" content="Learn about my experience, skills, and approach to web development." />
+    <meta property="og:type" content="website" />
+    
+    <title>About - Jane Developer | Accessible Web Developer</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="site-grid">
+      <header class="site-header" role="banner">
+        <div class="logo">
+          <a href="index.html">Jane Developer</a>
+        </div>
+        
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        
+        <button 
+          id="theme-toggle" 
+          class="theme-toggle" 
+          aria-pressed="false" 
+          aria-label="Toggle dark mode"
+          type="button">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </header>
+
+      <main class="content" id="main-content" role="main">
+        <article class="about-page" aria-labelledby="page-title">
+          <h1 id="page-title">About Me</h1>
+          
+          <section class="about-intro" aria-labelledby="intro-heading">
+            <h2 id="intro-heading">Who I Am</h2>
+            <p>I'm Jane Developer, a front-end developer with a passion for creating accessible, performant, and beautiful web interfaces. With over 5 years of experience, I've helped numerous organizations build inclusive digital experiences that work for everyone.</p>
+          </section>
+
+          <section class="about-experience" aria-labelledby="experience-heading">
+            <h2 id="experience-heading">Professional Experience</h2>
+            <div class="experience-list">
+              <article class="experience-item" aria-labelledby="role-1">
+                <h3 id="role-1">Senior Front-end Developer</h3>
+                <p class="experience-company">Acme Corporation</p>
+                <p class="experience-dates">2021 – Present</p>
+                <p>Led UI/UX initiatives for high-traffic web applications, implemented accessibility standards (WCAG 2.1 Level AA), and built a reusable component library. Mentored junior developers on semantic HTML and accessibility best practices.</p>
+              </article>
+
+              <article class="experience-item" aria-labelledby="role-2">
+                <h3 id="role-2">Front-end Engineer</h3>
+                <p class="experience-company">Pixel Labs</p>
+                <p class="experience-dates">2018 – 2021</p>
+                <p>Developed responsive web applications using modern CSS and JavaScript. Improved Core Web Vitals scores by 40% and achieved 100 Lighthouse accessibility scores on multiple projects.</p>
+              </article>
+
+              <article class="experience-item" aria-labelledby="role-3">
+                <h3 id="role-3">Web Developer</h3>
+                <p class="experience-company">StartUp Design Studio</p>
+                <p class="experience-dates">2019 – 2020</p>
+                <p>Built responsive landing pages and microsites. Implemented SEO best practices and improved organic traffic by 60%.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="about-education" aria-labelledby="education-heading">
+            <h2 id="education-heading">Education</h2>
+            <article class="education-item" aria-labelledby="degree-1">
+              <h3 id="degree-1">Bachelor of Science in Computer Science</h3>
+              <p class="education-school">Example State University</p>
+              <p class="education-year">Graduated 2018</p>
+            </article>
+          </section>
+
+          <section class="about-skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Technical Skills</h2>
+            
+            <div class="skills-category">
+              <h3>Languages & Markup</h3>
+              <ul>
+                <li>HTML5 (semantic, accessibility-first)</li>
+                <li>CSS3 (Grid, Flexbox, responsive design)</li>
+                <li>JavaScript (ES6+, vanilla and frameworks)</li>
+              </ul>
+            </div>
+
+            <div class="skills-category">
+              <h3>Accessibility & Standards</h3>
+              <ul>
+                <li>WCAG 2.1 Level AA compliance</li>
+                <li>ARIA attributes and roles</li>
+                <li>Keyboard navigation & screen readers</li>
+                <li>Semantic HTML best practices</li>
+              </ul>
+            </div>
+
+            <div class="skills-category">
+              <h3>Performance & SEO</h3>
+              <ul>
+                <li>Core Web Vitals optimization</li>
+                <li>Lighthouse auditing & optimization</li>
+                <li>SEO best practices</li>
+                <li>Performance monitoring & testing</li>
+              </ul>
+            </div>
+
+            <div class="skills-category">
+              <h3>Tools & Technologies</h3>
+              <ul>
+                <li>Version control (Git, GitHub)</li>
+                <li>Build tools (Webpack, Vite)</li>
+                <li>Testing (Jest, Cypress)</li>
+                <li>Design tools (Figma, Adobe XD)</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="about-approach" aria-labelledby="approach-heading">
+            <h2 id="approach-heading">My Approach</h2>
+            <p>I believe that accessibility isn't a feature to be bolted on at the end—it's a foundation for good design. Every project I work on follows these principles:</p>
+            <ul>
+              <li><strong>Semantic HTML First:</strong> Proper markup structure ensures content is meaningful for all users and devices.</li>
+              <li><strong>Progressive Enhancement:</strong> Start with core functionality and enhance with JavaScript for better experiences.</li>
+              <li><strong>Accessibility by Default:</strong> WCAG compliance and screen reader testing are part of the development process, not an afterthought.</li>
+              <li><strong>Performance Matters:</strong> Fast-loading pages improve user experience and SEO rankings.</li>
+              <li><strong>Testing & Validation:</strong> Regular audits with Lighthouse, browser testing, and real device testing ensure quality.</li>
+            </ul>
+          </section>
+
+          <section class="about-contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Let's Work Together</h2>
+            <p>If you're looking for a developer who prioritizes accessibility and quality, I'd love to hear from you.</p>
+            <p><a href="contact.html" class="cta">Get in Touch</a></p>
+          </section>
+        </article>
+      </main>
+
+      <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+          <p>&copy; <span id="year">2024</span> Jane Developer. All rights reserved.</p>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <p>Built with semantic HTML5, accessible CSS, and progressive enhancement principles.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      
+      const themeToggle = document.getElementById('theme-toggle');
+      const htmlElement = document.documentElement;
+      
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      if (savedTheme === 'dark') {
+        htmlElement.setAttribute('data-theme', 'dark');
+        themeToggle.setAttribute('aria-pressed', 'true');
+      }
+      
+      themeToggle.addEventListener('click', () => {
+        const currentTheme = htmlElement.getAttribute('data-theme') || 'light';
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        htmlElement.setAttribute('data-theme', newTheme);
+        themeToggle.setAttribute('aria-pressed', newTheme === 'dark');
+        localStorage.setItem('theme', newTheme);
+      });
+    </script>
+  </body>
+</html>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" role="contentinfo">
+        <p>&copy; <span id="year"></span> Jane Developer — <a href="index.html">Home</a></p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio projects by Jane Developer - Showcasing accessible, responsive web applications and design systems." />
+    <meta name="keywords" content="web projects, portfolio, case studies, responsive design, accessibility" />
+    <meta name="author" content="Jane Developer" />
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Projects - Jane Developer" />
+    <meta property="og:description" content="Explore my portfolio of accessible, responsive web projects and case studies." />
+    <meta property="og:type" content="website" />
+    
+    <title>Projects - Jane Developer | Accessible Web Developer</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="site-grid">
+      <header class="site-header" role="banner">
+        <div class="logo">
+          <a href="index.html">Jane Developer</a>
+        </div>
+        
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        
+        <button 
+          id="theme-toggle" 
+          class="theme-toggle" 
+          aria-pressed="false" 
+          aria-label="Toggle dark mode"
+          type="button">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </header>
+
+      <main class="content" id="main-content" role="main">
+        <section class="projects-page" aria-labelledby="page-title">
+          <h1 id="page-title">Featured Projects</h1>
+          <p class="intro-text">A selection of projects demonstrating semantic HTML5, WCAG accessibility compliance, responsive design, and performance optimization.</p>
+
+          <!-- Projects Grid with Semantic Structure -->
+          <div class="projects-grid">
+            
+            <!-- Project 1 -->
+            <article class="project-card" aria-labelledby="project-1-title">
+              <div class="project-image-wrapper">
+                <img 
+                  src="https://via.placeholder.com/800x450?text=Project+Alpha" 
+                  alt="Screenshot of Project Alpha showing accessible dashboard interface"
+                  loading="lazy"
+                  width="800"
+                  height="450"
+                />
+              </div>
+              <div class="card-body">
+                <h2 id="project-1-title">Project Alpha - Accessible Dashboard</h2>
+                <p class="project-summary">A responsive admin dashboard built with semantic HTML5, CSS Grid, and accessibility-first principles.</p>
+                
+                <div class="project-details">
+                  <p><strong>Key Features:</strong></p>
+                  <ul>
+                    <li>Semantic HTML5 structure with proper heading hierarchy</li>
+                    <li>WCAG 2.1 Level AA accessibility compliance</li>
+                    <li>Fully keyboard navigable interface</li>
+                    <li>Proper ARIA labels and roles</li>
+                    <li>Responsive design using CSS Grid and Flexbox</li>
+                    <li>100/100 Lighthouse accessibility score</li>
+                  </ul>
+                </div>
+
+                <div class="project-tech">
+                  <p><strong>Technologies:</strong> HTML5, CSS3, JavaScript, ARIA</p>
+                </div>
+
+                <div class="card-actions">
+                  <a href="#" aria-label="View live demo of Project Alpha - opens in new window" rel="noopener noreferrer">
+                    <span>View Live Demo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="#" aria-label="View source code on GitHub for Project Alpha - opens in new window" rel="noopener noreferrer">
+                    <span>Source Code</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="#" aria-label="Read case study for Project Alpha">
+                    <span>Case Study</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card" aria-labelledby="project-2-title">
+              <div class="project-image-wrapper">
+                <img 
+                  src="https://via.placeholder.com/800x450?text=Project+Beta" 
+                  alt="Screenshot of Project Beta showing component library with light and dark themes"
+                  loading="lazy"
+                  width="800"
+                  height="450"
+                />
+              </div>
+              <div class="card-body">
+                <h2 id="project-2-title">Project Beta - Design System</h2>
+                <p class="project-summary">A comprehensive design system with accessible components, theme support, and detailed documentation.</p>
+                
+                <div class="project-details">
+                  <p><strong>Key Features:</strong></p>
+                  <ul>
+                    <li>Reusable accessible component library</li>
+                    <li>Light and dark theme support</li>
+                    <li>Comprehensive component documentation</li>
+                    <li>Proper form controls with labels and error handling</li>
+                    <li>Custom focus indicators for keyboard navigation</li>
+                    <li>100/100 Lighthouse SEO score</li>
+                  </ul>
+                </div>
+
+                <div class="project-tech">
+                  <p><strong>Technologies:</strong> HTML5, CSS3, JavaScript, Design System</p>
+                </div>
+
+                <div class="card-actions">
+                  <a href="#" aria-label="View live demo of Project Beta - opens in new window" rel="noopener noreferrer">
+                    <span>View Live Demo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="#" aria-label="View source code on GitHub for Project Beta - opens in new window" rel="noopener noreferrer">
+                    <span>Source Code</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="#" aria-label="Read case study for Project Beta">
+                    <span>Case Study</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card" aria-labelledby="project-3-title">
+              <div class="project-image-wrapper">
+                <img 
+                  src="https://via.placeholder.com/800x450?text=Project+Gamma" 
+                  alt="Screenshot of Project Gamma showing interactive data visualizations with accessible patterns"
+                  loading="lazy"
+                  width="800"
+                  height="450"
+                />
+              </div>
+              <div class="card-body">
+                <h2 id="project-3-title">Project Gamma - Data Visualization</h2>
+                <p class="project-summary">Interactive data visualizations with accessible SVG patterns, keyboard controls, and comprehensive alternative text.</p>
+                
+                <div class="project-details">
+                  <p><strong>Key Features:</strong></p>
+                  <ul>
+                    <li>Accessible SVG charts and graphs</li>
+                    <li>Keyboard navigation for all interactive elements</li>
+                    <li>Screen reader friendly data representations</li>
+                    <li>Color contrast compliant for colorblind users</li>
+                    <li>Animated transitions with <code>prefers-reduced-motion</code> support</li>
+                    <li>Real-time data updates with live regions</li>
+                  </ul>
+                </div>
+
+                <div class="project-tech">
+                  <p><strong>Technologies:</strong> HTML5, CSS3, JavaScript, SVG, ARIA Live Regions</p>
+                </div>
+
+                <div class="card-actions">
+                  <a href="#" aria-label="View live demo of Project Gamma - opens in new window" rel="noopener noreferrer">
+                    <span>View Live Demo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="#" aria-label="View source code on GitHub for Project Gamma - opens in new window" rel="noopener noreferrer">
+                    <span>Source Code</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="#" aria-label="Read case study for Project Gamma">
+                    <span>Case Study</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card" aria-labelledby="project-4-title">
+              <div class="project-image-wrapper">
+                <img 
+                  src="https://via.placeholder.com/800x450?text=Project+Delta" 
+                  alt="Screenshot of Project Delta showing e-commerce website with accessible product catalog"
+                  loading="lazy"
+                  width="800"
+                  height="450"
+                />
+              </div>
+              <div class="card-body">
+                <h2 id="project-4-title">Project Delta - E-Commerce Platform</h2>
+                <p class="project-summary">Fully accessible e-commerce website with semantic product catalogs, shopping carts, and checkout processes.</p>
+                
+                <div class="project-details">
+                  <p><strong>Key Features:</strong></p>
+                  <ul>
+                    <li>Semantic product markup with schema.org microdata</li>
+                    <li>Accessible filter and search functionality</li>
+                    <li>Tab-navigable shopping cart and checkout</li>
+                    <li>Error messages with proper ARIA live regions</li>
+                    <li>Mobile-first responsive design</li>
+                    <li>Performance optimized with lazy loading</li>
+                  </ul>
+                </div>
+
+                <div class="project-tech">
+                  <p><strong>Technologies:</strong> HTML5, CSS3, JavaScript, Schema.org, ARIA</p>
+                </div>
+
+                <div class="card-actions">
+                  <a href="#" aria-label="View live demo of Project Delta - opens in new window" rel="noopener noreferrer">
+                    <span>View Live Demo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="#" aria-label="View source code on GitHub for Project Delta - opens in new window" rel="noopener noreferrer">
+                    <span>Source Code</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="#" aria-label="Read case study for Project Delta">
+                    <span>Case Study</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Call to Action -->
+          <section class="cta-section" aria-labelledby="cta-heading">
+            <h2 id="cta-heading">Ready to Start Your Project?</h2>
+            <p>Let's work together to create accessible, performant web experiences that work for everyone.</p>
+            <a href="contact.html" class="cta">Get in Touch</a>
+          </section>
+
+        </section>
+      </main>
+
+      <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+          <p>&copy; <span id="year">2024</span> Jane Developer. All rights reserved.</p>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <p>Built with semantic HTML5, accessible CSS, and progressive enhancement principles.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      
+      const themeToggle = document.getElementById('theme-toggle');
+      const htmlElement = document.documentElement;
+      
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      if (savedTheme === 'dark') {
+        htmlElement.setAttribute('data-theme', 'dark');
+        themeToggle.setAttribute('aria-pressed', 'true');
+      }
+      
+      themeToggle.addEventListener('click', () => {
+        const currentTheme = htmlElement.getAttribute('data-theme') || 'light';
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        htmlElement.setAttribute('data-theme', newTheme);
+        themeToggle.setAttribute('aria-pressed', newTheme === 'dark');
+        localStorage.setItem('theme', newTheme);
+      });
+    </script>
+  </body>
+</html>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img src="https://via.placeholder.com/800x450" alt="Project Gamma screenshot">
+              <div class="card-body">
+                <h3>Project Gamma</h3>
+                <p>Interactive data visualizations with focus on performance.</p>
+                <div class="card-actions">
+                  <a href="#">Demo</a>
+                  <a href="#">Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" role="contentinfo">
+        <p>&copy; <span id="year"></span> Jane Developer — <a href="index.html">Home</a></p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
